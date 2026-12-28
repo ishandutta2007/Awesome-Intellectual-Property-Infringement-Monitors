@@ -94,6 +94,7 @@ Sorted by **GitHub Stars_Count** (descending):
 ## 📚 Additional Open-Source & Research Tools
 
 - **[Sieve Scope](https://pypi.org/project/sieve-scope/)** — Fully local, zero-dependency, deterministic code plagiarism and structural similarity detection engine with a 7-bit observation space (H1–H7) for explainable forensic analysis.
+- **[IPtorch](https://iptorch.com/)** - Mechanical patent prior-art search and element-by-element claim charts across 6.2M US utility grants (1976+) and EP publications (Dec 1978+) with verbatim quoted passages, free text/file search, and public remote MCP (`https://iptorch.com/mcp/open`).
 - **[csim-ai](https://pypi.org/project/csim-ai/)** — Neural-augmented Python code plagiarism detector pairing ANTLR4 parse-tree normalization with contrastive bi-encoders and GBDT fusion.
 - **[UniMark](https://ar5iv.labs.arxiv.org/html/2512.12324)** — Multimodal watermarking and AI-generated content identification toolkit for tracking intellectual property in synthetic data.
 - **[semantic-copycat-minner](https://packages.ecosyste.ms/registries/pypi.org/packages/semantic-copycat-minner)** — Semantic analysis tool detecting AI-generated code derived from copyrighted source repositories.
